@@ -13,3 +13,6 @@ PRODUCT_BOOT_JARS += \
     system_ext:mediatek-common \
     system_ext:mediatek-telecom-common \
     system_ext:mediatek-telephony-common
+
+PRODUCT_SOONG_NAMESPACES += \
+    hardware/mediatek/frameworks
