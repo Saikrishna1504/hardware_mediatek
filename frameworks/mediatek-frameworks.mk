@@ -10,6 +10,6 @@ PRODUCT_PACKAGES += \
     mediatek-telephony-common
 
 PRODUCT_BOOT_JARS += \
-    system_ext:mediatek-common \
-    system_ext:mediatek-telecom-common \
-    system_ext:mediatek-telephony-common
+    platform:mediatek-common \
+    platform:mediatek-telecom-common \
+    platform:mediatek-telephony-common
